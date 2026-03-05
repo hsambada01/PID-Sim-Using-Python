@@ -1,5 +1,11 @@
 # Dynamic Tank Level Control Simulator
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Active-22C55E)
+![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows&logoColor=white)
+![GUI](https://img.shields.io/badge/GUI-Tkinter%20%2B%20Matplotlib-0EA5A5)
+![Repo](https://img.shields.io/badge/Repo-Public-2563EB)
+
 English version is available in `README.en.md`.
 
 Simulator kontrol level tangki berbasis `Python + Tkinter + Matplotlib` dengan visualisasi real-time, model PID, dan disturbance yang bisa dikonfigurasi.
@@ -214,40 +220,40 @@ python .\tank_pid_single_window_Rev05.py
 ## Step-by-Step Menjalankan Program (Windows + PowerShell)
 
 1. Buka folder project ini di VS Code.
-2. Buka terminal PowerShell di folder project.
-3. Cek Python tersedia:
+1. Buka terminal PowerShell di folder project.
+1. Cek Python tersedia:
 
 ```powershell
 python --version
 ```
 
-4. Buat virtual environment (sekali saja, jika belum ada):
+1. Buat virtual environment (sekali saja, jika belum ada):
 
 ```powershell
 python -m venv .venv
 ```
 
-5. Aktifkan virtual environment:
+1. Aktifkan virtual environment:
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
 
-6. Install dependency:
+1. Install dependency:
 
 ```powershell
 pip install -r requirements.txt
 ```
 
-7. Jalankan program utama (`Rev05`):
+1. Jalankan program utama (`Rev05`):
 
 ```powershell
 python .\tank_pid_single_window_Rev05.py
 ```
 
-8. Di GUI, klik `START` untuk mulai simulasi.
-9. (Opsional) Gunakan tombol `EXPORT CSV`, `EXPORT PNG`, atau `EXPORT JSON`.
-10. Untuk berhenti, tutup jendela GUI atau kembali ke terminal lalu tekan `Ctrl + C`.
+1. Di GUI, klik `START` untuk mulai simulasi.
+1. (Opsional) Gunakan tombol `EXPORT CSV`, `EXPORT PNG`, atau `EXPORT JSON`.
+1. Untuk berhenti, tutup jendela GUI atau kembali ke terminal lalu tekan `Ctrl + C`.
 
 Catatan jika Anda sudah punya venv lain (misal `.venv3128`):
 
@@ -269,7 +275,7 @@ Catatan jika Anda sudah punya venv lain (misal `.venv3128`):
 Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
 ```
 
-2. Error: `No module named numpy` atau `No module named matplotlib`
+1. Error: `No module named numpy` atau `No module named matplotlib`
 
 - Penyebab: dependency belum terpasang di environment yang aktif.
 - Solusi:
@@ -278,7 +284,7 @@ Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
 pip install -r requirements.txt
 ```
 
-3. Program tidak jalan karena Python command berbeda
+1. Program tidak jalan karena Python command berbeda
 
 - Solusi: jalankan Python langsung dari environment yang benar:
 
@@ -286,7 +292,7 @@ pip install -r requirements.txt
 & ".\.venv3128\Scripts\python.exe" .\tank_pid_single_window_Rev05.py
 ```
 
-4. Jendela GUI tidak muncul atau langsung tertutup
+1. Jendela GUI tidak muncul atau langsung tertutup
 
 - Pastikan perintah dijalankan di terminal interaktif lokal (bukan mode headless).
 - Jalankan ulang dari terminal PowerShell biasa dan cek pesan error jika ada.
@@ -296,7 +302,7 @@ pip install -r requirements.txt
 pip install --upgrade matplotlib
 ```
 
-5. Tombol export gagal menyimpan file
+1. Tombol export gagal menyimpan file
 
 - Pastikan folder tujuan memiliki izin tulis.
 - Hindari nama file dengan karakter spesial yang tidak valid.

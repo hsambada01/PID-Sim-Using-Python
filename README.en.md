@@ -1,5 +1,11 @@
 # Dynamic Tank Level Control Simulator
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Active-22C55E)
+![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows&logoColor=white)
+![GUI](https://img.shields.io/badge/GUI-Tkinter%20%2B%20Matplotlib-0EA5A5)
+![Repo](https://img.shields.io/badge/Repo-Public-2563EB)
+
 English documentation for this project.
 
 For Indonesian documentation, see `README.md`.
@@ -169,40 +175,40 @@ python .\tank_pid_single_window_Rev05.py
 ## Step-by-Step Run Guide (Windows + PowerShell)
 
 1. Open this project folder in VS Code.
-2. Open a PowerShell terminal in the project directory.
-3. Verify Python is available:
+1. Open a PowerShell terminal in the project directory.
+1. Verify Python is available:
 
 ```powershell
 python --version
 ```
 
-4. Create a virtual environment (one-time, if not already created):
+1. Create a virtual environment (one-time, if not already created):
 
 ```powershell
 python -m venv .venv
 ```
 
-5. Activate the virtual environment:
+1. Activate the virtual environment:
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
 
-6. Install dependencies:
+1. Install dependencies:
 
 ```powershell
 pip install -r requirements.txt
 ```
 
-7. Run the main app (`Rev05`):
+1. Run the main app (`Rev05`):
 
 ```powershell
 python .\tank_pid_single_window_Rev05.py
 ```
 
-8. In the GUI, click `START` to begin simulation.
-9. (Optional) Use `EXPORT CSV`, `EXPORT PNG`, or `EXPORT JSON`.
-10. To stop, close the GUI window or press `Ctrl + C` in terminal.
+1. In the GUI, click `START` to begin simulation.
+1. (Optional) Use `EXPORT CSV`, `EXPORT PNG`, or `EXPORT JSON`.
+1. To stop, close the GUI window or press `Ctrl + C` in terminal.
 
 If you already use another venv (for example `.venv3128`):
 
@@ -224,7 +230,7 @@ If you already use another venv (for example `.venv3128`):
 Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
 ```
 
-2. Error: `No module named numpy` or `No module named matplotlib`
+1. Error: `No module named numpy` or `No module named matplotlib`
 
 - Cause: dependencies are not installed in the active environment.
 - Fix:
@@ -233,7 +239,7 @@ Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
 pip install -r requirements.txt
 ```
 
-3. App does not run due to Python path mismatch
+1. App does not run due to Python path mismatch
 
 - Fix: call Python directly from the intended environment:
 
@@ -241,7 +247,7 @@ pip install -r requirements.txt
 & ".\.venv3128\Scripts\python.exe" .\tank_pid_single_window_Rev05.py
 ```
 
-4. GUI window does not appear or closes immediately
+1. GUI window does not appear or closes immediately
 
 - Ensure you run from a local interactive terminal (not headless mode).
 - Re-run from standard PowerShell and inspect any terminal error message.
@@ -251,7 +257,7 @@ pip install -r requirements.txt
 pip install --upgrade matplotlib
 ```
 
-5. Export button fails to save file
+1. Export button fails to save file
 
 - Ensure the target folder is writable.
 - Avoid invalid special characters in the filename.
